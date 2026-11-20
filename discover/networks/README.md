@@ -1,5 +1,5 @@
 ---
-title: 
+title:
 description: All the public networks the Ocean Protocol contracts are deployed to.
 ---
 
@@ -10,6 +10,7 @@ Ocean Protocol's smart contracts and [OCEAN](../ocean-token.md) are deployed on 
 The file [`address.json`](https://github.com/oceanprotocol/contracts/blob/v4main/addresses/address.json) holds up-to-date deployment addresses for all Ocean contracts.
 
 On tokens:
+
 - You need the network's native token to pay for gas to make transactions: ETH for Ethereum mainnet, MATIC for Polygon, etc. You typically get these from exchanges.
 - You may get OCEAN from an exchange, and bridge it as needed.
 - For testnets, you'll need "fake" native tokens to pay for gas, and "fake" OCEAN. Typically, you get these from faucets.
@@ -20,6 +21,7 @@ On tokens:
 Here are the networks that Ocean is deployed to.
 
 **Production Networks:**
+
 - Ethereum mainnet
 - Polygon mainnet
 - Oasis Sapphire mainnet
@@ -29,6 +31,7 @@ Here are the networks that Ocean is deployed to.
 - Moonriver
 
 **Test Networks:**
+
 - Görli
 - Sepolia
 - Oasis Sapphire testnet
@@ -38,7 +41,7 @@ The rest of this doc gives details for each network. You can skip it until you n
 
 ## Production Networks
 
-### Ethereum Mainnet 
+### Ethereum Mainnet
 
 <table>
 <tr><td>Native token</td><td>ETH</td></tr>
@@ -48,8 +51,7 @@ The rest of this doc gives details for each network. You can skip it until you n
 
 **Wallet.** To connect to Ethereum mainnet with e.g. MetaMask, click on the network name dropdown and select "Ethereum mainnet" from the list.
 
-
-### Polygon Mainnet 
+### Polygon Mainnet
 
 <table>
 <tbody>
@@ -64,9 +66,9 @@ The rest of this doc gives details for each network. You can skip it until you n
 
 **Bridge.** Follow the [Polygon Bridge guide](bridges.md) in our docs.
 
-### Oasis Sapphire Mainnet 
+### Oasis Sapphire Mainnet
 
-[Ocean Predictoor](../../predictoor/README.md) is deployed on Oasis Sapphire mainnet for its ability to keep EVM transactions private. This deployment does do not currently support ocean.js, ocean.py, or Ocean Market.
+This deployment does do not currently support ocean.js, ocean.py, or Ocean Market.
 
 <table>
 <tbody>
@@ -80,7 +82,7 @@ The rest of this doc gives details for each network. You can skip it until you n
 
 **Bridge.** Use [Celer](https://cbridge.celer.network/1/23294/OCEAN) to bridge OCEAN from Ethereum mainnet to Oasis Sapphire mainnet.
 
-### BNB Smart Chain 
+### BNB Smart Chain
 
 <table>
 <tbody>
@@ -96,7 +98,7 @@ This is one of the [Binance](https://binance.com)-spawned chains. BNB is the tok
 
 **Bridge.** Our [BNB Smart Chain Bridge Guide](bridges.md#bnb-smart-chain-bridge) describes how to get OCEAN to BNB Smart Chain.
 
-### Energy Web Chain (EWC) 
+### Energy Web Chain (EWC)
 
 <table>
 <tbody>
@@ -136,20 +138,17 @@ This is the chain for [Energy Web Foundation](https://www.energyweb.org/).
 </tbody>
 </table>
 
-
 [Moonriver](https://moonbeam.network/networks/moonriver/) is an EVM-based parachain of Kusama.
 
 **Wallet.** If Moonriver is not listed as a predefined network in your wallet, you can manually connect to it by following [Moonriver's guide](https://docs.moonbeam.network/builders/get-started/networks/moonriver/#connect-metamask).
 
 **Bridge.** To bridge assets between Moonriver and Ethereum mainnet, you can use the [Celer](https://cbridge.celer.network/bridge/moonriver-ethereum/).
 
-
 ## Test Networks
 
 Unlike production networks, tokens on test networks do not hold real economic value.
 
-
-###  Sepolia
+### Sepolia
 
 <table>
 <tbody>
@@ -163,11 +162,9 @@ Unlike production networks, tokens on test networks do not hold real economic va
 
 **Wallet.** To connect with e.g. MetaMask, select "Sepolia" from the network dropdown list(enable "Show test networks").
 
+### Oasis Sapphire Testnet
 
-###  Oasis Sapphire Testnet
-
-[Ocean Predictoor](../../predictoor/README.md) is deployed on Oasis Sapphire testnet. This deployment does do not currently support ocean.js, ocean.py, or Ocean Market.
-
+This deployment does do not currently support ocean.js, ocean.py, or Ocean Market.
 
 <table>
 <tbody>
@@ -181,8 +178,7 @@ Unlike production networks, tokens on test networks do not hold real economic va
 
 **Wallet.** If you cannot find Oasis Sapphire Testnet as a predefined network, you can manually connect to it by entering the following during import: Network Name: `Oasis Sapphire Testnet`, RPC URL: `https://testnet.sapphire.oasis.dev`, Chain ID: `23295`, Token: `ROSE`. For further info, see [Oasis tokens docs](https://docs.oasis.io/general/manage-tokens/).
 
-
-###  Optimism (OP) Sepolia
+### Optimism (OP) Sepolia
 
 <table>
 <tbody>
@@ -196,9 +192,8 @@ Unlike production networks, tokens on test networks do not hold real economic va
 
 **Wallet.** If OP Sepolia is not listed as a predefined network, follow [OP's Guide](https://community.optimism.io/docs/useful-tools/networks/#op-sepolia).
 
-----
+---
 
 _Next: [Bridges](bridges.md)_
 
 _Back: [OCEAN: the Ocean token](../ocean-token.md)_
-

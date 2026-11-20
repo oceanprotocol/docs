@@ -1,5 +1,5 @@
 ---
-description: 
+description:
 ---
 
 <div align="center"><figure><img src="../.gitbook/assets/discover/wait.png" width="60%"></figure></div>
@@ -11,6 +11,7 @@ Ocean is a decentralized data and compute protocol.
 AI lives on data and compute; Ocean facilitates it.
 
 Ocean has two specific parts:
+
 - A live tech stack. At the core is **Datatokens**, **Ocean Nodes**, and **Compute-to-Data**
 - A lively community. This includes **builders, data scientists**, and **Ocean Ambassadors**. Ocean's community is active on **social media**.
 
@@ -35,6 +36,7 @@ Data can be on Azure or AWS, Filecoin or Arweave, REST APIs or smart contract fe
 ## Tech: Ocean Compute-to-Data
 
 This enables one buy & sell private data, while preserving privacy
+
 - Private data is valuable: using it can improve research and business outcomes. But concerns over privacy and control make it hard to access.
 - Compute-to-Data (C2D) grants access run compute against the data, _on the same premises of the data_. Only the results are visible to the consumer. The data never leaves the premises. Decentralized blockchain technology does the handshaking.
 - C2D enables people to sell private data while preserving privacy, as an opportunity for companies to monetize their data assets.
@@ -46,7 +48,7 @@ This enables one buy & sell private data, while preserving privacy
 
 ## Tech: Ocean Nodes
 
-Ocean Nodes enable decentralized computing by turning idle compute resources into a monetizable compute-ready infrastructure to scale AI. 
+Ocean Nodes enable decentralized computing by turning idle compute resources into a monetizable compute-ready infrastructure to scale AI.
 
 - Scalable AI Compute on Demand: Access a global network of compute resources for faster training and inference without owning physical hardware.
 - Peer-to-Peer Compute Network: Leverage a decentralized network of nodes where participants share compute power directly, enhancing efficiency and resilience.
@@ -68,7 +70,7 @@ Ocean has a lively [ecosystem](https://oceanprotocol.com/explore/ecosystem) of d
 
 <div align="center"><figure><img src="../.gitbook/assets/discover/builders.png" width="50%"></figure></div>
 
-The Ocean ecosystem also contains many data scientists and AI enthusiasts, excited about the future of AI & data. You can find them doing [predictions](https://www.predictoor.ai/), [data challenges](https://competitions.desights.ai/challenge/list), [Data Farming](https://docs.oceanprotocol.com/data-farming), and more.
+The Ocean ecosystem also contains many data scientists and AI enthusiasts, excited about the future of AI & data. You can find them doing [data challenges](https://competitions.desights.ai/challenge/list), [Data Farming](https://docs.oceanprotocol.com/data-farming), and more.
 
 ## Community: Ocean Ambassadors
 
@@ -82,7 +84,7 @@ Follow Ocean on [Twitter](https://twitter.com/OceanProtocol) or [Telegram](https
 
 Finally, the [Ocean blog](https://blog.oceanprotocol.com/) has regular updates.
 
-----
+---
 
 _Next: [What can you do with Ocean?](benefits.md)_
 
