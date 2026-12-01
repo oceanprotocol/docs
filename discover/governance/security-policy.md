@@ -112,7 +112,7 @@ We maintain a single, **project-wide advisory archive** covering every Ocean Pro
 
 [https://github.com/OceanProtocolEnterprise/.github/blob/main/SECURITY-ADVISORIES.md](https://github.com/OceanProtocolEnterprise/.github/blob/main/SECURITY-ADVISORIES.md)
 
-Individual advisories are published as **GitHub Security Advisories (GHSA)** — on the affected repository's Security tab, or on the [`oceanprotocol/.github`](https://github.com/oceanprotocol/.github/security/advisories) repository for cross-cutting issues — and we request CVE identifiers where applicable. Every published advisory is indexed in the archive above, so there is one place to see all Ocean Protocol advisories regardless of which repository they affect. Each entry records the affected versions, impact, severity, the fixed version(s), and credit to the reporter.
+Individual advisories are published as **GitHub Security Advisories (GHSA)** — on the affected repository's Security tab, or on the `OceanProtocolEnterprise/.github` repository for cross-cutting issues — and we request CVE identifiers where applicable. Every published advisory is indexed in the archive above, so there is one place to see all Ocean Protocol advisories regardless of which repository they affect. Each entry records the affected versions, impact, severity, the fixed version(s), and credit to the reporter.
 
 ***
 
