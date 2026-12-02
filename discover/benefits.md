@@ -2,11 +2,11 @@
 
 This page shows things you can do with Ocean...
 
-* As a builder
-* As a data scientist
-* As Ocean Node runner
-* As an OCEAN holder
-* Become an Ocean ambassador
+- As a builder
+- As a data scientist
+- As Ocean Node runner
+- As an OCEAN holder
+- Become an Ocean ambassador
 
 Let's explore each...
 
@@ -50,8 +50,6 @@ To dive deeper, please go to [Developers page](../developers/).
 
 <div align="center">
 
-<figure><img src="../.gitbook/assets/predictoor/predictoor_ui_crop.png" alt=""><figcaption></figcaption></figure>
-
 </div>
 
 <details>
@@ -59,14 +57,6 @@ To dive deeper, please go to [Developers page](../developers/).
 <summary>Use Ocean in Python</summary>
 
 The [**ocean.py**](../data-scientists/ocean.py/) library is built for the key environment of data scientists: Python. Use it to earn $ from your data, share your data, get more data from others, and see provenance of data usage.
-
-</details>
-
-<details>
-
-<summary>Do crypto price predictions</summary>
-
-With [Ocean Predictoor](../predictoor/), you submit predictions for the future price of BTC, ETH etc, and earn. The more accurate your predictions, the more $ you can earn.
 
 </details>
 
@@ -80,14 +70,14 @@ Ocean regularly offer [data science challenges](../data-scientists/join-a-data-c
 
 To dive deeper, please go to [Data Scientists page](../data-scientists/).
 
-## What Ocean Node runners can do 
+## What Ocean Node runners can do
 
 <details>
 
 <summary>Monetize your computing hardware</summary>
 
 You can monetize any machine with idle compute power, from personal laptops and gaming PCs to high-performance servers and cloud instances, by connecting them to Ocean Nodes. These machines contribute unused CPU or GPU resources to a decentralized compute network, earning rewards for AI training, inference, or data processing.
-  
+
 </details>
 
 ## What OCEAN holders can do
@@ -96,7 +86,7 @@ You can monetize any machine with idle compute power, from personal laptops and 
 
 <summary>Earn Rewards via Data Farming</summary>
 
-Ocean's [Data Farming](../data-farming/) incentives program rewards OCEAN to participants who make accurate predictions of the price directions of DeFi crypto tokens. Most of the activity happens on [Predictoor.ai](https://www.predictoor.ai/). Explore more [here](https://docs.oceanprotocol.com/data-farming/predictoordf)
+Ocean's [Data Farming](../data-farming/) incentives program rewards OCEAN to participants who participate in active rewards streams.
 
 </details>
 
@@ -120,7 +110,7 @@ To become a member of the Ambassador Program, follow these steps:
 
 </details>
 
-***
+---
 
 _Next:_ [_OCEAN: The Ocean token_](ocean-token.md)
 

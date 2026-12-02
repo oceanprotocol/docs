@@ -66,7 +66,7 @@ Here are some examples.
 
 - **Small $, slow**. Traditional music is small $ and slow, because incumbents like Universal dominate by controlling the back catalogue.
 - **Large $, slow**. Medicine is large $ but slow, due to the approval process.
-Small $, fast. Decentralized music is fast but small $ (for now! Fingers crossed).
+  Small $, fast. Decentralized music is fast but small $ (for now! Fingers crossed).
 
 **We want: large $, fast.** Here are the standouts.
 
@@ -77,11 +77,10 @@ Small $, fast. Decentralized music is fast but small $ (for now! Fingers crossed
 
 We encourage you - as a builder - to choose projects that close the data value-creation loops. Especially loops with maximum $ and speed.
 
-We follow our advice for internal projects too. Predictoor, Data Farming, and DeFi-oriented data challenges are standout examples.
+We follow our advice for internal projects too. Data Farming, and DeFi-oriented data challenges are standout examples.
 
 ### Summary
+
 To sustain and thrive in the open data economy: make money!
 
 Do this by closing the data value-creation loop, in a vertical / opportunity where you can loop quickly and the $ opportunity is large.
-
-
