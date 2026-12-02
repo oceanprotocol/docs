@@ -6,7 +6,7 @@ coverY: 0
 
 # 💰 Data Farming
 
-**Data Farming (DF) is Ocean's incentive program.** It rewards OCEAN to participants who participate to different active Streams.
+**Data Farming (DF) is Ocean's incentive program.** It rewards participants with OCEAN for taking part in DF Streams.
 
 **[The DF webapp](https://df.oceandao.org)** is where users perform most DF actions.
 
@@ -20,14 +20,14 @@ DF Streams evolve over time. The next two sections cover past & future DF stream
 
 In **Passive DF**, users locked OCEAN for veOCEAN. In **Active DF**, users allocated veOCEAN to curate data assets.
 
-- veOCEAN, Passive DF, and Active DF were [retired](https://blog.oceanprotocol.com/passive-volume-data-farming-airdrop-has-completed-they-are-now-retired-6933520b5fcb) on May 3, 2024, alongside an an airdrop to veOCEAN holders.
+- veOCEAN, Passive DF, and Active DF were [retired](https://blog.oceanprotocol.com/passive-volume-data-farming-airdrop-has-completed-they-are-now-retired-6933520b5fcb) on May 3, 2024, alongside an airdrop to veOCEAN holders.
 - **veOCEAN holders can claim airdrop & past rewards at** **[df.oceandao.org/rewards](https://df.oceandao.org/rewards)**.
 - The locked OCEAN will unlock according to its schedule (up to 4 years)
 - [This article](https://blog.oceanprotocol.com/passive-volume-data-farming-airdrop-has-completed-they-are-now-retired-6933520b5fcb) has details.
 
 In **Challenge DF**, users did weekly one-off predictions. It was [retired](https://blog.oceanprotocol.com/df62-completes-and-df63-launches-predictoor-df-is-here-081fc78ceb70) on Nov 30, 2023.
 
-In **Predictoor DF**, users run prediction bots to earn continuously. It was retired on Dec 3, 2026.
+In **Predictoor DF**, users ran prediction bots to earn continuously. It was retired on Dec 3, 2026.
 
 For further details, the ["Data Farming Series" article](https://blog.oceanprotocol.com/ocean-data-farming-series-c7922f1d0e45) chronicles week-by-week rewards and DF evolution.
 
