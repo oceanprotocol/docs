@@ -36,13 +36,8 @@ For further details, the ["Data Farming Series" article](https://blog.oceanproto
 Potential DF evolution includes:
 
 - New stream: run Unified Backend nodes. [Details](https://blog.oceanprotocol.com/ocean-protocol-update-2024-e463bf855b03#f779).
-- New stream: decentralized model training for world-world models. [Details](https://blog.oceanprotocol.com/ocean-protocol-update-2024-e463bf855b03#4da0).
-
-
 
 ## Networks
-
-Predictoor DF rewards were paid out on Oasis Sapphire; past rewards can still be claimed there.
 
 Passive DF and Volume DF reward payouts are on Ethereum network.
 
