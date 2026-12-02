@@ -143,3 +143,14 @@ redirects:
   data-farming/volume-df/: data-farming/README.md
   data-farming/volume-df/delegation-in-volume-df: data-farming/README.md
   data-farming/volume-df/guide-to-volume-df: data-farming/README.md
+  data-farming/predictoordf: data-farming/README.md
+  data-farming/predictoordf-guide: data-farming/README.md
+  data-farming/predictoor-df/: data-farming/README.md
+  data-farming/predictoor-df/guide-to-predictoor-df: data-farming/README.md
+  predictoor: README.md
+  predictoor/pdr-intro: README.md
+  predictoor/pdr-architecture: README.md
+  predictoor/pdr-earn: README.md
+  predictoor/pdr-parameters: README.md
+  predictoor/pdr-faq: README.md
+  predictoor/pdr-resources: README.md

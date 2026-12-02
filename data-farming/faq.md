@@ -17,16 +17,14 @@ No. All DF streams are currently shut down, stay tuned for feature announcements
 
 <details>
 
-<summary>Where can I claim my reards?</summary>
+<summary>Where can I claim my rewards?</summary>
 
-You can find the actionable buttons or further instructions at DF [website](predictoordf.md), on rewards tab.
+You can find the actionable buttons or further instructions at the [DF webapp](https://df.oceandao.org/rewards), on the Rewards tab.
 
 </details>
 
 Congrats! You've completed reading Data Farming docs.
 
-_Next: Jump to [DF main](README.md)._
+_Next: Jump to [Docs main](../README.md) and click on your interest._
 
-_Or: Jump to [Docs main](../README.md) and click on your interest._
-
-_Back: [Predictoor DF Guide](predictoordf-guide.md)_
+_Back: [DF main](README.md)_

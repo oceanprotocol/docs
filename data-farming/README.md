@@ -27,7 +27,7 @@ In **Passive DF**, users locked OCEAN for veOCEAN. In **Active DF**, users alloc
 
 In **Challenge DF**, users did weekly one-off predictions. It was [retired](https://blog.oceanprotocol.com/df62-completes-and-df63-launches-predictoor-df-is-here-081fc78ceb70) on Nov 30, 2023.
 
-In **Predictoor DF**, users run prediction bots to earn continuously. It was [retired](https://blog.oceanprotocol.com/df62-completes-and-df63-launches-predictoor-df-is-here-081fc78ceb70) on Dec 3, 2026.
+In **Predictoor DF**, users run prediction bots to earn continuously. It was retired on Dec 3, 2026.
 
 For further details, the ["Data Farming Series" article](https://blog.oceanprotocol.com/ocean-data-farming-series-c7922f1d0e45) chronicles week-by-week rewards and DF evolution.
 
@@ -42,7 +42,7 @@ Potential DF evolution includes:
 
 ## Networks
 
-Rewards for Predictoor DF are on Oasis Sapphire.
+Predictoor DF rewards were paid out on Oasis Sapphire; past rewards can still be claimed there.
 
 Passive DF and Volume DF reward payouts are on Ethereum network.
 
@@ -56,6 +56,6 @@ The [networks docs](../discover/networks/) have more info.
 
 ---
 
-_Next:_ _[Predictoor DF](predictoordf.md)_
+_Next:_ _[DF FAQ](faq.md)_
 
 _Back:_ _[Docs main](../)_

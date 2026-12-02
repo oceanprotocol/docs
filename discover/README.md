@@ -18,7 +18,7 @@ Ocean is a decentralized data & compute protocol built to scale AI. Its core tec
 ### Ocean Users Are...
 
 * [**Developers**](../developers/)**.** Build token-gated AI dApps, or run an Ocean Node.
-* [**Data scientists**](../data-scientists/)**.** Earn via predictions, annotations & challenges
+* [**Data scientists**](../data-scientists/)**.** Earn via annotations & challenges
 * [**Ocean ambassadors**](https://oceanprotocol.com/explore/community)
 * [**Ocean Node Runners**](https://docs.oceanprotocol.com/developers/ocean-node)**.** Monetize your idle computing hardware 
 

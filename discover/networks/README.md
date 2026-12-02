@@ -169,9 +169,8 @@ This deployment does do not currently support ocean.js, ocean.py, or Ocean Marke
 <table>
 <tbody>
 <tr><td>Native token</td><td>(fake) ROSE</td></tr>
-<tr><td>Native token faucet</td><td><a href="https://github.com/oceanprotocol/pdr-backend/blob/main/READMEs/testnet-faucet.md#get-fake-rose-on-sapphire-testnet">Here</a></td></tr>
+<tr><td>Native token faucet</td><td><a href="https://faucet.testnet.oasis.io/">Here</a></td></tr>
 <tr><td>OCEAN address</td><td><a href="https://explorer.oasis.io/testnet/sapphire/address/0x973e69303259B0c2543a38665122b773D28405fB">0x973e69303259B0c2543a38665122b773D28405fB</a></td></tr>
-<tr><td>OCEAN faucet</td><td><a href="https://github.com/oceanprotocol/pdr-backend/blob/main/READMEs/testnet-faucet.md#get-fake-ocean-on-sapphire-testnet">Here</a></td></tr>
 <tr><td>Explorer</td><td><a href="https://explorer.oasis.io/testnet/sapphire/">https://explorer.oasis.io/testnet/sapphire</a></td></tr>
 </tbody>
 </table>
