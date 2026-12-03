@@ -10,7 +10,7 @@
     * [Operational Decision Making](discover/governance/operational-decision-making.md)
     * [Strategic Decision Making](discover/governance/strategic-decision-making.md)
     * [Contributions & Quality Assurance](discover/governance/contributions-and-quality-assurance.md)
-    * [Reporting an Bug or Issue](discover/governance/reporting-an-bug-or-issue.md)
+    * [Reporting a Bug or Issue](discover/governance/reporting-a-bug-or-issue.md)
     * [Security Policy](discover/governance/security-policy.md)
     * [Code of Conduct](discover/governance/code-of-conduct.md)
   * [Licensing](discover/licensing.md)

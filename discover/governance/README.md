@@ -15,4 +15,7 @@ Quick links to pages in this section:
 * [Operational Decision Making](https://docs.oceanenterprise.io/~/revisions/x26BXC6KT8zMWxX3gyfl/discover/governance/operational-decision-making)
 * [Strategic Decision Making](https://docs.oceanenterprise.io/~/revisions/x26BXC6KT8zMWxX3gyfl/discover/governance/strategic-decision-making)
 * [Contributions & Quality Assurance](https://docs.oceanenterprise.io/~/revisions/x26BXC6KT8zMWxX3gyfl/discover/governance/contributions-and-quality-assurance)
+* [Reporting a Bug or Issue](reporting-a-bug-or-issue.md)
+* [Security Policy](security-policy.md)
 * [Code of Conduct](https://docs.oceanenterprise.io/~/revisions/x26BXC6KT8zMWxX3gyfl/discover/governance/code-of-conduct)
+
